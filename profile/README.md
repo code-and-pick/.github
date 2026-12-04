@@ -8,15 +8,13 @@
 
 **우리 동네 MFC 재고로 주문받아, 라이더가 바로 가져다주는 퀵 이커머스 서비스**
 
-고객 앱 · 라이더 앱 · MFC 앱 · DC/운영 백오피스, 그리고 그 뒤의 Spring Boot 마이크로서비스까지 직접 만들었습니다.
+주문 버튼을 누르는 순간부터 문 앞에 도착하기까지 —<br>그 사이의 **앱 · 웹 · 서버 · 물류 현장 시뮬레이터**를 6명이 6주 동안 직접 만들었습니다.
 
 **[팀원 · 담당](#-팀)** &nbsp;|&nbsp; **개발 기간** 2026.10.23 ~ 2026.12.04
 
 <br>
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack-backend.png" width="820" alt="아키텍처 — Backend · Infra">
-
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack-client.png" width="820" alt="아키텍처 — App · Web · Simulation">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack.png" width="820" alt="기술 스택 — 서버 · 앱 · 웹 · 시뮬레이터">
 
 <br>
 
@@ -122,7 +120,7 @@
 
 ## 🧩 프로젝트 구조
 
-<p align="center"><img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/structure.png" width="820" alt="프로젝트 구조 — 앱·백오피스 → API Gateway → 업무 서비스 46개 → Kafka → PostgreSQL"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/structure.png" width="640" alt="프로젝트 구조 — 앱·백오피스 → API Gateway → 업무 서비스 46개 → Kafka → PostgreSQL"></p>
 
 | 저장소 | 내용 |
 |---|---|
