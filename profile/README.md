@@ -10,7 +10,9 @@
 
 주문 버튼을 누르는 순간부터 문 앞에 도착하기까지 —<br>그 사이의 **앱 · 웹 · 서버 · 물류 현장 시뮬레이터**를 6명이 6주 동안 직접 만들었습니다.
 
-**[팀원 · 담당](#-팀)** &nbsp;|&nbsp; **개발 기간** 2026.10.23 ~ 2026.12.04
+<a href="#-팀"><img src="https://img.shields.io/badge/%ED%8C%80%EC%9B%90_%C2%B7_%EB%8B%B4%EB%8B%B9-7C5CFF?style=for-the-badge&logo=github&logoColor=white" alt="팀원 · 담당"></a> <a href="https://github.com/code-and-pick/pmart-backend"><img src="https://img.shields.io/badge/%EB%B0%B1%EC%97%94%EB%93%9C-2B3150?style=for-the-badge&logo=springboot&logoColor=white" alt="백엔드"></a> <a href="https://github.com/code-and-pick/pmart-clients"><img src="https://img.shields.io/badge/%EC%95%B1%C2%B7%EC%9B%B9-2B3150?style=for-the-badge&logo=flutter&logoColor=white" alt="앱·웹"></a> <a href="#-가상-현장-시뮬레이터"><img src="https://img.shields.io/badge/%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%ED%84%B0-2B3150?style=for-the-badge&logo=threedotjs&logoColor=white" alt="시뮬레이터"></a>
+
+<sub>개발 기간 2026.10.23 ~ 2026.12.04</sub>
 
 <br>
 
@@ -18,7 +20,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/org-hero.gif" width="820" alt="MFC 3D 가상 현장과 고객 앱">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/org-hero.webp" width="820" alt="MFC 3D 가상 현장과 고객 앱">
 
 <!-- 시연 영상이 올라가면 아래 줄의 주석을 풀고 주소를 넣는다 -->
 <!-- <br>▶ <a href="https://youtu.be/영상주소"><b>시연 영상 보기</b></a> -->
@@ -80,7 +82,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/order-flow.gif" width="820" alt="고객 주문, MFC PDA 피킹, 라이더 픽업, 고객 앱 실시간 위치">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/order-flow.webp" width="820" alt="고객 주문, MFC PDA 피킹, 라이더 픽업, 고객 앱 실시간 위치">
 
 </div>
 
@@ -92,7 +94,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/transfer.gif" width="760" alt="DC Wave 피킹·상차부터 MFC 입고·재고 반영까지">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/transfer.webp" width="760" alt="DC Wave 피킹·상차부터 MFC 입고·재고 반영까지">
 
 </div>
 
@@ -104,7 +106,7 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/backoffice-sso.gif" width="760" alt="백오피스 5종 SSO 전환">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/backoffice-sso.webp" width="760" alt="백오피스 5종 SSO 전환">
 
 </div>
 
@@ -112,7 +114,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/sims-trio.gif" width="820" alt="MFC 3D, DC 3D, 라이더 지도 시뮬레이터">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/sims-trio.webp" width="820" alt="MFC 3D, DC 3D, 라이더 지도 시뮬레이터">
 
 [MFC 3D](https://github.com/code-and-pick/pmart-mfc-simulation) &nbsp;·&nbsp; [DC 3D](https://github.com/code-and-pick/pmart-cdc-simulation) &nbsp;·&nbsp; [라이더 지도](https://github.com/code-and-pick/pmart-rider-simulation)
 
@@ -120,7 +122,13 @@
 
 ## 🧩 프로젝트 구조
 
-<p align="center"><img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/structure.png" width="640" alt="프로젝트 구조 — 앱·백오피스 → API Gateway → 업무 서비스 46개 → Kafka → PostgreSQL"></p>
+```mermaid
+flowchart LR
+    APP["고객 · 라이더 · MFC 앱<br/>백오피스 웹 5종"] --> GW["API Gateway<br/>인증 · 요청 제한"]
+    GW --> SVC["업무 서비스 50개<br/>(MSA)"]
+    SVC <-->|이벤트| K[("Kafka")]
+    SVC --> DB[("PostgreSQL<br/>서비스마다 따로")]
+```
 
 | 저장소 | 내용 |
 |---|---|
