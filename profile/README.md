@@ -10,53 +10,124 @@
 
 고객 앱 · 라이더 앱 · MFC 앱 · DC/운영 백오피스, 그리고 그 뒤의 Spring Boot 마이크로서비스까지 직접 만들었습니다.
 
-**[팀원 · 담당](#팀)** &nbsp;|&nbsp; **개발 기간** 2026.10.23 ~ 2026.12.04
+**[팀원 · 담당](#-팀)** &nbsp;|&nbsp; **개발 기간** 2026.10.23 ~ 2026.12.04
+
+<br>
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack-backend.png" width="820" alt="아키텍처 — Backend · Infra">
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack-client.png" width="820" alt="아키텍처 — App · Web · Simulation">
+
+<br>
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/org-hero.gif" width="820" alt="MFC 3D 가상 현장과 고객 앱">
+
+<!-- 시연 영상이 올라가면 아래 줄의 주석을 풀고 주소를 넣는다 -->
+<!-- <br>▶ <a href="https://youtu.be/영상주소"><b>시연 영상 보기</b></a> -->
 
 </div>
 
 <br>
 
-<!-- [미리보기] 사진·영상이 생기면 이 블록의 주석(맨 위·맨 아래 줄)을 풀고 이미지 주소를 맞춘다. 파일은 profile/images/ (절대 주소로 넣는다)
-## 미리보기
+## ✨ 주요 기능
 
-▶ 시연 영상: https://youtu.be/영상주소
+<table>
+<tr>
+<td width="33%" valign="top">
 
-| 고객 앱 | 라이더 앱 | MFC 앱 |
-|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/customer-home.png" width="220"> | <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/rider-offer.png" width="220"> | <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/mfc-picking.png" width="220"> |
+### 📱 고객 앱
+동네 MFC 상품을 골라 **결제**하고, 배달 중인 **라이더 위치를 지도로** 봅니다.<br><sub>소셜 로그인 · 검색 · 쿠폰 · 리뷰 · AI 상담</sub>
 
-| DC 백오피스 | 통합 백오피스 |
-|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/dc-backoffice.png" width="400"> | <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/backoffice-dashboard.png" width="400"> |
--->
+</td>
+<td width="33%" valign="top">
 
-## 주요 기능
+### 🛵 라이더 앱
+배정된 배달을 수락하고, MFC 에서 **QR 을 찍어 상품을 받아** 집 앞까지 갑니다.<br><sub>길 안내 · 완료 사진 · 정산</sub>
 
-- **고객 앱**: 소셜 로그인(Google·카카오·네이버), 상품 검색, 장바구니·쿠폰, 토스페이먼츠 결제, 주문·배송 조회, 리뷰, AI 상담
-- **라이더 앱**: 출근·배차 수락, MFC에서 QR로 상품 인계, 길 안내, 배달 완료 사진, 정산
-- **MFC 앱 (PDA 앱)**: 피킹·포장, 라이더 인계, 입고·적치, 재고 실사
-- **DC 백오피스**: 중앙 물류센터 입고·보충, 출고 작업, 재고·품질 관리
-- **운영 백오피스**: 주문·고객·상품·승인·문의 관리, 대시보드 (통합·MFC·CDC·라이더·인사 웹을 한 번 로그인으로 오감)
+</td>
+<td width="33%" valign="top">
 
-## 기술 스택
+### 📦 MFC 앱 (PDA)
+센터 작업자가 **바코드를 찍으며** 상품을 담고 · 포장하고 · 라이더에게 넘깁니다.<br><sub>입고 · 선반 채우기 · 재고 실사</sub>
 
-| 분야 | 사용 기술 |
-|---|---|
-| Backend | <img src="https://img.shields.io/badge/Java-21-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21"> <img src="https://img.shields.io/badge/Spring_Boot-4.0.9-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 4.0.9"> <img src="https://img.shields.io/badge/Spring_Cloud-2025.1-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud 2025.1"> <img src="https://img.shields.io/badge/Google_OR--Tools-9.15-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OR-Tools 9.15"> |
-| Data · Messaging | <img src="https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL 17"> <img src="https://img.shields.io/badge/Redis-7-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis 7"> <img src="https://img.shields.io/badge/Apache_Kafka-4.1-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka 4.1"> <img src="https://img.shields.io/badge/Elasticsearch-8.18-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch 8.18"> <img src="https://img.shields.io/badge/Debezium-CDC-91D443?style=flat-square&logo=debezium&logoColor=white" alt="Debezium CDC"> |
-| Client | <img src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.47"> <img src="https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React 19"> <img src="https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript 7"> <img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 8"> |
-| AI | <img src="https://img.shields.io/badge/Ollama-local_LLM-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama local LLM"> <img src="https://img.shields.io/badge/pgvector-RAG-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector RAG"> |
-| Infra · 관측 | <img src="https://img.shields.io/badge/Docker-Jib-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker Jib"> <img src="https://img.shields.io/badge/Keycloak-SSO-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak SSO"> <img src="https://img.shields.io/badge/Prometheus-metrics-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus metrics"> <img src="https://img.shields.io/badge/Grafana-dashboard-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana dashboard"> <img src="https://img.shields.io/badge/Elastic_Stack-logs-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic Stack logs"> |
-| 협업 | <img src="https://img.shields.io/badge/GitHub-PR-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub PR"> <img src="https://img.shields.io/badge/Gradle-Kotlin_DSL-02303A?style=flat-square&logo=gradle&logoColor=white" alt="Gradle Kotlin DSL"> |
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 
-## 프로젝트 구조
+### 🏭 DC 백오피스
+큰 창고(DC)에서 **어느 MFC 로 무엇을 보낼지** 관리하고 출고를 지켜봅니다.<br><sub>출고 관제 · 재고 · 실사</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### 🖥️ 운영 백오피스
+본사 · MFC · DC · 라이더 · 인사 웹 다섯 개를 **한 번 로그인으로** 오갑니다.<br><sub>주문 · 고객 · 상품 · 승인 · 문의</sub>
+
+</td>
+<td width="33%" valign="top">
+
+### 🧪 가상 현장
+센터와 라이더를 **3D · 지도로 가상 운영**해, 실제 서버가 현장처럼 도는지 확인합니다.<br><sub>MFC 3D · DC 3D · 라이더 지도</sub>
+
+</td>
+</tr>
+</table>
+
+## 🔄 주문 하나가 집 앞까지
+
+<div align="center">
+
+**결제** &nbsp;➜&nbsp; **MFC 피킹·포장** &nbsp;➜&nbsp; **라이더 QR 픽업** &nbsp;➜&nbsp; **실시간 위치** &nbsp;➜&nbsp; **배달 완료**
+
+<br>
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/order-flow.gif" width="820" alt="고객 주문, MFC PDA 피킹, 라이더 픽업, 고객 앱 실시간 위치">
+
+</div>
+
+## 🚚 DC → MFC 재고 이동
+
+<div align="center">
+
+동네 MFC 재고가 떨어지면 큰 창고(DC)가 **상품을 담아 트럭으로 보내고**, MFC 가 받아 선반에 넣으면 **재고에 바로 반영**됩니다.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/transfer.gif" width="760" alt="DC Wave 피킹·상차부터 MFC 입고·재고 반영까지">
+
+</div>
+
+## 🖥️ 백오피스 5종 — 한 번 로그인으로
+
+<div align="center">
+
+통합 · MFC · DC · 라이더 · 인사 백오피스를 **로그인 한 번으로** 메뉴에서 바로 오갑니다.
+
+<br>
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/backoffice-sso.gif" width="760" alt="백오피스 5종 SSO 전환">
+
+</div>
+
+## 🧪 가상 현장 시뮬레이터
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/sims-trio.gif" width="820" alt="MFC 3D, DC 3D, 라이더 지도 시뮬레이터">
+
+[MFC 3D](https://github.com/code-and-pick/pmart-mfc-simulation) &nbsp;·&nbsp; [DC 3D](https://github.com/code-and-pick/pmart-cdc-simulation) &nbsp;·&nbsp; [라이더 지도](https://github.com/code-and-pick/pmart-rider-simulation)
+
+</div>
+
+## 🧩 프로젝트 구조
 
 ```
 앱(고객·라이더·MFC) · 백오피스 웹
         │
    API Gateway (인증 · 요청 제한)
         │
-   업무 서비스 41개 ── Kafka(이벤트) ── PostgreSQL(서비스마다 따로)
+   업무 서비스 46개 ── Kafka(이벤트) ── PostgreSQL(서비스마다 따로)
    커머스 · 주문/결제 · MFC · CDC · 배송 · 플랫폼
 ```
 
@@ -69,35 +140,39 @@
 | [pmart-cdc-simulation](https://github.com/code-and-pick/pmart-cdc-simulation) | 중앙 물류센터(CDC) 시뮬레이터 |
 | [pmart-rider-simulation](https://github.com/code-and-pick/pmart-rider-simulation) | 라이더 배달 시뮬레이터 |
 
-## 시작하기
+## 🚀 시작하기
 
-필요한 것: JDK 21, Docker, Flutter 3.47 이상, Node.js 22.12 이상
+**필요한 것** — JDK 21 · Docker · Flutter 3.47 이상 · Node.js 22.12 이상
+
+**1️⃣ 서버 띄우기**
 
 ```bash
-# 백엔드
 git clone https://github.com/code-and-pick/pmart-backend.git && cd pmart-backend
-git clone https://github.com/code-and-pick/pmart-config.git deploy/lan/.config-repo   # 설정
-docker compose -f deploy/local/docker-compose.yml up -d                              # PostgreSQL·Kafka·Redis 등
+git clone https://github.com/code-and-pick/pmart-config.git deploy/lan/.config-repo   # 설정 받기
+docker compose -f deploy/local/docker-compose.yml up -d                              # DB · Kafka · Redis
 ./gradlew :platform-services:config-server:bootRun --args='--spring.profiles.active=local'
 ./gradlew :services:order-service:bootRun --args='--spring.profiles.active=local'   # 띄울 서비스마다
-
-# 앱 (서버 없이 목 데이터로)
-git clone https://github.com/code-and-pick/pmart-clients.git && cd pmart-clients
-cd apps/customer_app && flutter run --dart-define=PMART_ENV=mock
-npm install && npm run dev -w web/backoffice
 ```
 
-자세한 내용은 각 저장소 README를 봐 주세요.
+**2️⃣ 앱 · 웹 띄우기** — 서버 없이 가짜 데이터로도 돌아갑니다
 
-## 협업 규칙
+```bash
+git clone https://github.com/code-and-pick/pmart-clients.git && cd pmart-clients
+cd apps/customer_app && flutter run --dart-define=PMART_ENV=mock   # 고객 앱
+npm install && npm run dev -w web/backoffice                        # 백오피스 웹
+```
 
-- 브랜치는 `<영역>/<주제>` (예: `mfc/picking-queue`)로 만들고 PR로 합칩니다. main에 바로 올리지 않습니다.
-- API·이벤트를 바꿀 때는 계약(`contracts/`)부터 고치고 코드를 맞춥니다.
-- 커밋 메시지는 `feat(order-service): …`, `fix(…)`, `docs(…)` 처럼 씁니다.
-- 다른 영역에 필요한 것은 요청서(`docs/architecture/service-requests/`)로 남깁니다.
+<sub>더 자세한 방법은 저장소마다 README 에 있습니다.</sub>
+
+## 🤝 함께 일하는 방식
+
+- 🌿 작업은 **브랜치를 만들어 PR 로** 합칩니다. main 에 바로 올리지 않습니다.
+- 📜 서버 API 를 바꿀 때는 **규격 문서부터** 고치고 코드를 맞춥니다.
+- ✍️ 커밋 메시지는 `feat(order-service): …` · `fix(…)` · `docs(…)` 처럼 씁니다.
+- 📮 다른 팀 서비스에 필요한 게 생기면 **요청서**로 남깁니다.
 <!-- 문의 채널이 정해지면 여기에 한 줄: - 문의: (채널 링크) -->
 
-## 팀
+## 👥 팀
 
 <!-- [사진 자리 5] 팀 사진(선택) — profile/images/team.png 를 올린 뒤 아래 줄의 주석을 푼다 -->
 <!-- <p align="center"><img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/team.png" width="820" alt="팀 사진"></p> -->
@@ -123,10 +198,3 @@ npm install && npm run dev -w web/backoffice
 | 이유현 | MFC 서비스(재고·피킹/포장·입고·작업 배정·위치·품질), MFC 앱, MFC 백오피스 웹 |
 | 이종근 | 백오피스 서버(backoffice-bff)·상담/사건 서비스, 통합·인사 백오피스 웹, 웹 공통 코드, Vault |
 | 전소영 | AI 상담(RAG): 운영자·고객 상담 서비스, 지식 색인과 평가 |
-
-
----
-
-<div align="center">
-
-</div>
