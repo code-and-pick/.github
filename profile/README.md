@@ -122,14 +122,7 @@
 
 ## 🧩 프로젝트 구조
 
-```
-앱(고객·라이더·MFC) · 백오피스 웹
-        │
-   API Gateway (인증 · 요청 제한)
-        │
-   업무 서비스 46개 ── Kafka(이벤트) ── PostgreSQL(서비스마다 따로)
-   커머스 · 주문/결제 · MFC · CDC · 배송 · 플랫폼
-```
+<p align="center"><img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/structure.png" width="820" alt="프로젝트 구조 — 앱·백오피스 → API Gateway → 업무 서비스 46개 → Kafka → PostgreSQL"></p>
 
 | 저장소 | 내용 |
 |---|---|
