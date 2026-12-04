@@ -1,8 +1,5 @@
 <div align="center">
 
-[동성인재개발교육원](https://www.dshrd.or.kr/)<br>
-교과과정: [클라우드 AI기반 마이크로서비스 풀스택(리액트/자바) 개발](https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501497&tracseTme=2&cstmConsTme=&crseTracseSe=C0061&trainstCstmrId=&tracseReqstsCd=&focusId=)
-
 <br>
 
 <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/logo.webp" width="420" alt="PMart 로고">
@@ -131,7 +128,5 @@ npm install && npm run dev -w web/backoffice
 ---
 
 <div align="center">
-
-지도: 서성원 훈련 교사
 
 </div>
