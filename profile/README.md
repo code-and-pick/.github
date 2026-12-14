@@ -16,10 +16,6 @@
 
 <br>
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack.png" width="820" alt="기술 스택 — 서버 · 앱 · 웹 · 시뮬레이터">
-
-<br>
-
 <img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/org-hero.webp" width="820" alt="MFC 3D 가상 현장과 고객 앱">
 
 <!-- 시연 영상이 올라가면 아래 줄의 주석을 풀고 주소를 넣는다 -->
@@ -28,6 +24,14 @@
 </div>
 
 <br>
+
+## 🧩 프로젝트 구조
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/architecture.png" width="820" alt="아키텍처 — 앱·웹 → API Gateway → 업무 서비스 44개 · Kafka(Outbox → Debezium CDC) → 데이터·관측 · 외부 연동">
+
+</div>
 
 ## ✨ 주요 기능
 
@@ -120,13 +124,15 @@
 
 </div>
 
-## 🧩 프로젝트 구조
+## 🧰 기술 스택
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/architecture.png" width="820" alt="아키텍처 — 앱·웹 → API Gateway → 업무 서비스 44개 · Kafka(Outbox → Debezium CDC) → 데이터·관측 · 외부 연동">
+<img src="https://raw.githubusercontent.com/code-and-pick/.github/main/profile/images/stack.png" width="820" alt="기술 스택 — 서버 · 앱 · 웹 · 시뮬레이터">
 
 </div>
+
+### 📁 폴더
 
 | 저장소 | 내용 |
 |---|---|
